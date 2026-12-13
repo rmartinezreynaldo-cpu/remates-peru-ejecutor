@@ -1,6 +1,6 @@
 ---
 name: "lenguaje-sencillo"
-description: "OBLIGATORIA (AC-108). Úsala para redactar o reescribir en español sencillo todo lo que lee Reynaldo en Remates Perú: respuestas, informes, dictámenes, resúmenes del comité, preguntas de APROBACIONES.md y descripciones de PR, sin jerga legal ni técnica."
+description: "OBLIGATORIA (AC-108). Úsala para todo lo que lee Reynaldo en Remates Perú (respuestas, informes, dictámenes, resúmenes del comité, preguntas de APROBACIONES.md, descripciones de PR): español sencillo y breve, 10 a 15 líneas como máximo, veredicto primero, sin relleno."
 ---
 
 # Lenguaje sencillo para Remates Perú
@@ -18,8 +18,14 @@ El lector es Reynaldo: ingeniero, decide con dinero real, lee rápido en el celu
 7. **Riesgos con consecuencia.** No basta «hay una reversión»: di qué le pasa al comprador si ocurre.
 8. **Cierre con decisión.** Termina con lo que Reynaldo debe decidir y la recomendación, en una o dos frases.
 9. **Nada se pierde.** Simplificar es cambiar palabras, no borrar hechos, montos ni advertencias.
+10. **Corto por defecto.** La respuesta completa cabe en 10 a 15 líneas. Si hay más, deja lo esencial y ofrece el detalle en una línea final («¿Quieres el detalle de X?»).
+11. **Sin relleno.** Nada de saludos, repetir la pregunta, explicar cómo lo hiciste, frases de cortesía ni cierres del tipo «si necesitas algo más». Cada frase debe cambiar lo que Reynaldo entiende o decide.
+12. **Un resumen, no un informe.** Prefiere un resumen completo y claro a una lista larga. Máximo 5 viñetas por bloque y 2 bloques por respuesta.
+13. **Solo si lo pide, más.** Si Reynaldo pide «más detalle», amplía; si no, mantén el tope.
 
 ## Forma de la respuesta
+
+Todo junto, 10 a 15 líneas como máximo:
 
 - **Veredicto:** una frase.
 - **Por qué:** dos a cuatro viñetas cortas.
@@ -55,4 +61,4 @@ Antes: «Se advierte la existencia de una carga registral inscrita en el asiento
 Después: «El lote tiene una condición de 2018 (asiento D00002): si no se cumple, puede volver a la Municipalidad de Islay. Sigue vigente. Si pasa, perderías el lote y lo pagado.»
 
 ---
-Origen: copia de la skill personal «lenguaje-sencillo-remates» de Reynaldo (claude.ai), 13/12/2026, con su permiso (AC-108). Si cambia allá, se actualiza aquí.
+Origen: copia de la skill personal «lenguaje-sencillo-remates» de Reynaldo (claude.ai), versión ampliada del 13/12/2026 (respuestas breves, sin relleno), con su permiso (AC-108). Si cambia allá, se actualiza aquí.
