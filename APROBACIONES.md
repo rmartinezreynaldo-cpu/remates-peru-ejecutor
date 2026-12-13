@@ -4,7 +4,7 @@ Preguntas que esperan el sí del propietario. Las lee el resumen de las 6:00 y d
 
 ## Entradas
 
-### A-20261213-0421 · pendiente
+### A-20261213-0421 · respondida
 - Fecha: 2026-12-13 04:20 (Lima)
 - Pide: Claude (nube) · claude/memoria-persistente-20261213 · PR #20
 - Pregunta: ¿Activo en el ejecutor el control de entrega que impide que una sesión de desarrollo se detenga con su plan a medias?
@@ -12,9 +12,9 @@ Preguntas que esperan el sí del propietario. Las lee el resumen de las 6:00 y d
 - Opción 2: No; el ejecutor queda solo con las reglas escritas.
 - Recomendación: Opción 1, porque solo actúa en sesiones con un plan ACTIVO en su rama y no cambia los workflows; elige 2 si prefieres que nada nuevo se cargue en el ejecutor.
 - Si no responde: las reglas escritas valen igual; solo falta el recordatorio automático.
-- Respuesta:
+- Respuesta: 2026-12-13 04:31 · Opción 2 · propietario, chat principal de Claude
 
-### A-20261213-0420 · pendiente
+### A-20261213-0420 · respondida
 - Fecha: 2026-12-13 04:20 (Lima)
 - Pide: Claude (nube) · claude/memoria-persistente-20261213 · PR #20
 - Pregunta: ¿Fusiono a main el borrador #20 (memoria persistente y trabajo continuo)?
@@ -22,4 +22,4 @@ Preguntas que esperan el sí del propietario. Las lee el resumen de las 6:00 y d
 - Opción 2: No por ahora; queda en borrador.
 - Recomendación: Opción 1, porque solo añade documentos y un control que no gasta ni toca la aplicación; recuerda que este repositorio es público y su main está bloqueado a propósito: fusionar exige tu desbloqueo.
 - Si no responde: nada se fusiona; las sesiones siguen con lo que no depende de esto.
-- Respuesta:
+- Respuesta: 2026-12-13 04:29 · Opción 1 · propietario, chat principal de Claude
