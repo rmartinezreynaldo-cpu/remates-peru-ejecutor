@@ -22,4 +22,4 @@ Preguntas que esperan el sí del propietario. Las lee el resumen de las 6:00 y d
 - Opción 2: No por ahora; queda en borrador.
 - Recomendación: Opción 1, porque solo añade documentos y un control que no gasta ni toca la aplicación; recuerda que este repositorio es público y su main está bloqueado a propósito: fusionar exige tu desbloqueo.
 - Si no responde: nada se fusiona; las sesiones siguen con lo que no depende de esto.
-- Respuesta: 2026-12-13 04:29 · Opción 1 · propietario, chat principal de Claude
+- Respuesta: 2026-12-13 04:34 · Opción 2 · propietario, chat principal de Claude
